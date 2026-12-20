@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Uncensored Local AI</string>
+    <string name="app_tagline">Run uncensored LLMs natively on any device</string>
+    <string name="notification_channel_name">Uncensored Local AI</string>
+    <string name="notification_channel_description">Keeps downloads and AI inference running</string>
+</resources>

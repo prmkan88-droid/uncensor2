@@ -1,0 +1,6 @@
+{
+  "name": "Uncensored Local AI",
+  "description": "Run local GGUF AI models on-device with chat history, model library, local OpenAI-compatible API server, hardware configuration, and diagnostic logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
